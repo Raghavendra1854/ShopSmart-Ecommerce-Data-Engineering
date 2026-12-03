@@ -172,6 +172,10 @@ Note: Configure the processed Parquet data paths in app.py according to your loc
 
 To develop a reliable and scalable data engineering pipeline that transforms raw e-commerce data into meaningful business insights.
 
+## Dashboard Preview
+
+![ShopSmart Dashboard](dashboard-preview.png)
+
 
 
 \## Author
